@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SkillSwap – Learn Together, Grow Together</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Font Awesome Icons -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+  />
+
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Decorative Background Orbs -->
+  <div class="bg-orb orb-1" aria-hidden="true"></div>
+  <div class="bg-orb orb-2" aria-hidden="true"></div>
+  <div class="bg-orb orb-3" aria-hidden="true"></div>
+
+  <!-- ================= NAVBAR ================= -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="#home" class="logo">
+        <span class="logo-icon">
+          <i class="fa-solid fa-arrows-rotate"></i>
+        </span>
+        <span class="logo-text">Skill<span>Swap</span></span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Main Navigation">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#explore" class="nav-link">Explore Skills</a>
+        <a href="#teach" class="nav-link">Teach</a>
+        <a href="#community" class="nav-link">Community</a>
+        <div class="nav-mobile-actions">
+          <button class="btn btn-primary full-width mobile-login-trigger" type="button">
+            <i class="fa-regular fa-user"></i> Login / Sign Up
+          </button>
+        </div>
+      </nav>
+
+      <div class="nav-actions">
+        <button
+          class="icon-btn theme-toggle"
+          id="themeToggle"
+          type="button"
+          aria-label="Toggle dark and light mode"
+          title="Toggle Theme"
+        >
+          <i class="fa-solid fa-moon" id="themeIcon"></i>
+        </button>
+
+        <div id="authArea">
+          <button class="btn btn-primary btn-sm" id="openAuthModalBtn" type="button">
+            <i class="fa-regular fa-user"></i>
+            <span>Login</span>
+          </button>
+        </div>
+
+        <button
+          class="hamburger"
+          id="hamburgerBtn"
+          type="button"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ================= HERO SECTION ================= -->
+    <section class="hero section" id="home">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="badge-pill">
+            <span class="pulse-dot"></span>
+            Peer-to-Peer Student Learning Platform
+          </div>
+          <h1 class="hero-title">
+            Learn Together, <br />
+            <span class="gradient-text">Grow Together.</span>
+          </h1>
+          <p class="hero-subtitle">
+            Exchange knowledge with fellow students across campuses. Teach what you
+            master, learn what excites you, and build real-world skills without barriers.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#explore" class="btn btn-primary btn-lg">
+              <i class="fa-solid fa-compass"></i> Explore Skills
+            </a>
+            <a href="#teach" class="btn btn-glass btn-lg">
+              <i class="fa-solid fa-plus"></i> Share a Skill
+            </a>
+          </div>
+
+          <div class="hero-stats">
+            <div class="stat-item">
+              <strong id="totalSkillsCount">0</strong>
+              <span>Active Skills</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+              <strong>1,240+</strong>
+              <span>Student Mentors</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+              <strong>98%</strong>
+              <span>Match Success</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- SaaS Dashboard Preview Card -->
+        <div class="hero-visual reveal">
+          <div class="glass-card dashboard-preview">
+            <div class="dash-header">
+              <div class="window-dots">
+                <span></span><span></span><span></span>
+              </div>
+              <span class="dash-title">SkillSwap Live Workspace</span>
+              <span class="status-badge">
+                <i class="fa-solid fa-circle"></i> Live
+              </span>
+            </div>
+
+            <div class="dash-metrics">
+              <div class="metric-box">
+                <div class="metric-icon purple">
+                  <i class="fa-solid fa-code"></i>
+                </div>
+                <div>
+                  <small>Top Category</small>
+                  <strong>Web Development</strong>
+                </div>
+              </div>
+              <div class="metric-box">
+                <div class="metric-icon blue">
+                  <i class="fa-solid fa-handshake-angle"></i>
+                </div>
+                <div>
+                  <small>Swaps This Week</small>
+                  <strong>342 Sessions</strong>
+                </div>
+              </div>
+            </div>
+
+            <div class="dash-activity">
+              <div class="activity-title">Recent Skill Matches</div>
+              <div class="activity-item">
+                <div class="avatar-sm grad-1">AR</div>
+                <div class="activity-info">
+                  <strong>Aarav &amp; Maya</strong>
+                  <span>Python Basics ↔ Figma UI</span>
+                </div>
+                <span class="tag-mini">Matched</span>
+              </div>
+              <div class="activity-item">
+                <div class="avatar-sm grad-2">SK</div>
+                <div class="activity-info">
+                  <strong>Sofia &amp; Liam</strong>
+                  <span>Public Speaking ↔ React Hooks</span>
+                </div>
+                <span class="tag-mini">Active</span>
+              </div>
+              <div class="activity-item">
+                <div class="avatar-sm grad-3">NP</div>
+                <div class="activity-info">
+                  <strong>Neha &amp; Ethan</strong>
+                  <span>ML Models ↔ CSS Grid</span>
+                </div>
+                <span class="tag-mini">New</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= EXPLORE SKILLS SECTION ================= -->
+    <section class="section" id="explore">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Skill Marketplace</span>
+          <h2 class="section-title">Explore Student Skills</h2>
+          <p class="section-desc">
+            Search skills by topic or student, filter by category, and connect to learn or teach.
+          </p>
+        </div>
+
+        <!-- Search & Filter Controls -->
+        <div class="glass-card controls-bar reveal">
+          <div class="search-wrapper">
+            <i class="fa-solid fa-magnifying-glass search-icon"></i>
+            <input
+              type="text"
+              id="skillSearchInput"
+              class="search-input"
+              placeholder="Search skills, topics, or student names (e.g., Python, Figma, Maya)..."
+              aria-label="Search skills"
+            />
+            <button
+              type="button"
+              id="clearSearchBtn"
+              class="clear-search hidden"
+              aria-label="Clear search"
+            >
+              <i class="fa-solid fa-xmark"></i>
+            </button>
+          </div>
+
+          <div class="category-filters" id="categoryFilters" role="tablist" aria-label="Skill Categories">
+            <button class="filter-chip active" data-category="All" type="button">All</button>
+            <button class="filter-chip" data-category="Programming" type="button">
+              <i class="fa-solid fa-terminal"></i> Programming
+            </button>
+            <button class="filter-chip" data-category="Web Development" type="button">
+              <i class="fa-solid fa-globe"></i> Web Development
+            </button>
+            <button class="filter-chip" data-category="UI/UX Design" type="button">
+              <i class="fa-solid fa-pen-nib"></i> UI/UX Design
+            </button>
+            <button class="filter-chip" data-category="AI & ML" type="button">
+              <i class="fa-solid fa-brain"></i> AI &amp; ML
+            </button>
+            <button class="filter-chip" data-category="Communication" type="button">
+              <i class="fa-solid fa-comments"></i> Communication
+            </button>
+          </div>
+        </div>
+
+        <!-- Results Meta Bar -->
+        <div class="results-meta">
+          <p id="resultsCountText">Showing all skills</p>
+          <div class="mode-filter">
+            <label for="typeFilterSelect">Show:</label>
+            <select id="typeFilterSelect" class="select-compact" aria-label="Filter by Learn or Teach">
+              <option value="All">All Modes</option>
+              <option value="Learn">Available to Learn</option>
+              <option value="Teach">Looking to Learn (Teach Them)</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Dynamic Skill Cards Grid -->
+        <div class="skills-grid" id="skillsGrid"></div>
+
+        <!-- Empty State -->
+        <div class="glass-card empty-state hidden" id="emptyState">
+          <i class="fa-solid fa-folder-open"></i>
+          <h3>No matching skills found</h3>
+          <p>Try adjusting your search keywords or selecting a different category.</p>
+          <button class="btn btn-primary btn-sm" id="resetFiltersBtn" type="button">
+            Reset Filters
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= ADD SKILL / TEACH SECTION ================= -->
+    <section class="section" id="teach">
+      <div class="container">
+        <div class="teach-wrapper glass-card reveal">
+          <div class="teach-info">
+            <span class="section-tag">Share Your Expertise</span>
+            <h2 class="section-title">Add a New Skill to SkillSwap</h2>
+            <p class="section-desc">
+              Whether you want to mentor peers in JavaScript or find someone to help you master
+              public speaking, post your skill card in seconds.
+            </p>
+
+            <ul class="benefit-list">
+              <li>
+                <span class="benefit-icon"><i class="fa-solid fa-check"></i></span>
+                <div>
+                  <strong>Instant Visibility</strong>
+                  <p>Your skill card appears immediately in the live marketplace.</p>
+                </div>
+              </li>
+              <li>
+                <span class="benefit-icon"><i class="fa-solid fa-check"></i></span>
+                <div>
+                  <strong>Saved Automatically</strong>
+                  <p>Your added skills stay saved in your browser using LocalStorage.</p>
+                </div>
+              </li>
+              <li>
+                <span class="benefit-icon"><i class="fa-solid fa-check"></i></span>
+                <div>
+                  <strong>Build Your Portfolio</strong>
+                  <p>Gain mentorship badges and collaborate on student projects.</p>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+          <form class="skill-form" id="addSkillForm" novalidate>
+            <h3 class="form-heading">Create Skill Card</h3>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="studentName">Student Name <span class="req">*</span></label>
+                <input
+                  type="text"
+                  id="studentName"
+                  placeholder="e.g., Riya Sharma"
+                  required
+                />
+                <small class="error-msg" id="studentNameError"></small>
+              </div>
+
+              <div class="form-group">
+                <label for="skillTitle">Skill Title <span class="req">*</span></label>
+                <input
+                  type="text"
+                  id="skillTitle"
+                  placeholder="e.g., Tailwind CSS & Grid"
+                  required
+                />
+                <small class="error-msg" id="skillTitleError"></small>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="skillCategory">Category <span class="req">*</span></label>
+                <select id="skillCategory" required>
+                  <option value="">Select category</option>
+                  <option value="Programming">Programming</option>
+                  <option value="Web Development">Web Development</option>
+                  <option value="UI/UX Design">UI/UX Design</option>
+                  <option value="AI & ML">AI &amp; ML</option>
+                  <option value="Communication">Communication</option>
+                </select>
+                <small class="error-msg" id="skillCategoryError"></small>
+              </div>
+
+              <div class="form-group">
+                <label for="skillLevel">Skill Level <span class="req">*</span></label>
+                <select id="skillLevel" required>
+                  <option value="">Select level</option>
+                  <option value="Beginner">Beginner</option>
+                  <option value="Intermediate">Intermediate</option>
+                  <option value="Advanced">Advanced</option>
+                </select>
+                <small class="error-msg" id="skillLevelError"></small>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="skillMode">Action Type <span class="req">*</span></label>
+              <select id="skillMode" required>
+                <option value="Learn">I can Teach this (Others click Learn)</option>
+                <option value="Teach">I want to Learn this (Others click Teach)</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="skillDescription">Short Description <span class="req">*</span></label>
+              <textarea
+                id="skillDescription"
+                rows="3"
+                placeholder="Describe what you will cover or what you'd like to learn..."
+                required
+              ></textarea>
+              <small class="error-msg" id="skillDescriptionError"></small>
+            </div>
+
+            <button type="submit" class="btn btn-primary full-width">
+              <i class="fa-solid fa-paper-plane"></i> Publish Skill Card
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= COMMUNITY / STUDENT PROFILES SECTION ================= -->
+    <section class="section" id="community">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Student Community</span>
+          <h2 class="section-title">Featured Student Profiles</h2>
+          <p class="section-desc">
+            Meet active learners and mentors who regularly swap skills and host study sessions.
+          </p>
+        </div>
+
+        <div class="profiles-grid" id="profilesGrid"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#home" class="logo">
+          <span class="logo-icon">
+            <i class="fa-solid fa-arrows-rotate"></i>
+          </span>
+          <span class="logo-text">Skill<span>Swap</span></span>
+        </a>
+        <p>
+          Empowering students worldwide to share knowledge, build confidence, and grow
+          together through collaborative peer-to-peer learning.
+        </p>
+        <div class="social-links">
+          <a href="#community" aria-label="GitHub" title="GitHub">
+            <i class="fa-brands fa-github"></i>
+          </a>
+          <a href="#community" aria-label="LinkedIn" title="LinkedIn">
+            <i class="fa-brands fa-linkedin-in"></i>
+          </a>
+          <a href="#community" aria-label="Twitter" title="Twitter / X">
+            <i class="fa-brands fa-x-twitter"></i>
+          </a>
+          <a href="#community" aria-label="Discord" title="Discord">
+            <i class="fa-brands fa-discord"></i>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-links">
+        <h4>Platform</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#explore">Explore Skills</a></li>
+          <li><a href="#teach">Share a Skill</a></li>
+          <li><a href="#community">Community</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-links">
+        <h4>About</h4>
+        <ul>
+          <li><a href="#home">Our Mission</a></li>
+          <li><a href="#community">Student Mentors</a></li>
+          <li><a href="#teach">How SkillSwap Works</a></li>
+          <li><a href="#explore">Categories</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-contact">
+        <h4>Contact Us</h4>
+        <p><i class="fa-regular fa-envelope"></i> hello@skillswap.edu</p>
+        <p><i class="fa-solid fa-location-dot"></i> Campus Innovation Hub, Bengaluru</p>
+        <p><i class="fa-regular fa-clock"></i> 24/7 Peer Study Community</p>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; <span id="currentYear"></span> SkillSwap – Learn Together, Grow Together. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- ================= LOGIN / SIGNUP MODAL ================= -->
+  <div class="modal-overlay" id="authModal" role="dialog" aria-modal="true" aria-labelledby="authModalTitle">
+    <div class="modal-card glass-card">
+      <button class="modal-close" id="closeAuthModalBtn" type="button" aria-label="Close modal">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+
+      <div class="modal-header">
+        <div class="modal-logo">
+          <i class="fa-solid fa-arrows-rotate"></i>
+        </div>
+        <h2 id="authModalTitle">Welcome to SkillSwap</h2>
+        <p>Join thousands of students exchanging skills daily.</p>
+      </div>
+
+      <div class="auth-tabs">
+        <button class="auth-tab active" data-tab="login" type="button">Login</button>
+        <button class="auth-tab" data-tab="signup" type="button">Sign Up</button>
+      </div>
+
+      <!-- Login Form -->
+      <form id="loginForm" class="auth-form" novalidate>
+        <div class="form-group">
+          <label for="loginEmail">Student Email</label>
+          <input type="email" id="loginEmail" placeholder="you@university.edu" required />
+          <small class="error-msg" id="loginEmailError"></small>
+        </div>
+        <div class="form-group">
+          <label for="loginPassword">Password</label>
+          <input type="password" id="loginPassword" placeholder="Enter your password" required />
+          <small class="error-msg" id="loginPasswordError"></small>
+        </div>
+        <button type="submit" class="btn btn-primary full-width">
+          Login to Account
+        </button>
+      </form>
+
+      <!-- Signup Form -->
+      <form id="signupForm" class="auth-form hidden" novalidate>
+        <div class="form-group">
+          <label for="signupName">Full Name</label>
+          <input type="text" id="signupName" placeholder="e.g., Kabir Verma" required />
+          <small class="error-msg" id="signupNameError"></small>
